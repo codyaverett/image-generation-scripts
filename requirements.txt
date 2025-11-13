@@ -1,0 +1,19 @@
+# Core dependencies for MPS-accelerated Stable Diffusion on Apple Silicon
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Model loading
+safetensors>=0.3.0
+
+# System utilities
+psutil>=5.9.0
+
+# Optional but recommended for better performance
+scipy>=1.10.0
+ftfy>=6.1.0
